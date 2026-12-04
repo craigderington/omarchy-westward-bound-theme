@@ -1,0 +1,36 @@
+{
+  "title": "Westward Bound",
+  "scenes": [
+    {
+      "file": "01-first-light.png",
+      "title": "First Light",
+      "kind": "AI-generated photograph"
+    },
+    {
+      "file": "02-heartland-dusk.png",
+      "title": "Heartland Dusk",
+      "kind": "AI-generated photograph"
+    },
+    {
+      "file": "03-open-road.jpeg",
+      "title": "The Open Road",
+      "kind": "user-supplied photograph"
+    },
+    {
+      "file": "04-western-pass.png",
+      "title": "Western Pass",
+      "kind": "AI-generated photograph"
+    },
+    {
+      "file": "05-pacific-arrival.png",
+      "title": "Pacific Arrival",
+      "kind": "AI-generated photograph"
+    },
+    {
+      "file": "06-dusk-crossing.png",
+      "title": "Dusk Crossing",
+      "kind": "AI-generated photograph"
+    }
+  ],
+  "slug": "westward-bound"
+}

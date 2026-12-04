@@ -1,0 +1,13 @@
+# Cava colors, generated from the active Omarchy theme's colors.toml.
+# Background is omitted on purpose so cava stays transparent with the terminal.
+
+[color]
+foreground = '#e5ac67'
+gradient = 1
+gradient_count = 6
+gradient_color_1 = '#89a9bb'
+gradient_color_2 = '#b9a1b3'
+gradient_color_3 = '#e5ac67'
+gradient_color_4 = '#86b9b0'
+gradient_color_5 = '#9fb78b'
+gradient_color_6 = '#fff1db'

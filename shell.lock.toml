@@ -1,0 +1,14 @@
+# Westward Bound: sunset light on charcoal glass.
+[lock]
+background = "#171c19"
+background-alpha = 0.93
+text = "#fff1db"
+placeholder = "#c6c4b4"
+text-error = "#f0a18d"
+border = "#ab9176"
+border-active = "#e5ac67 #f3d49a #ab9176 25deg"
+border-error = "#f0a18d"
+border-alpha = 1.0
+border-width = 2
+selection = "#e5ac67"
+selection-alpha = 0.35

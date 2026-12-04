@@ -1,0 +1,24 @@
+# Amber focus and lake-blue hover.
+[controls]
+normal-color = "#c6c4b4"
+normal-fill-alpha = 0.04
+normal-border = "#89958e"
+normal-border-width = 1
+normal-border-alpha = 0.4
+hover-cursor-color = "#a5c9dc"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#89a9bb"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+focus-color = "#fff1db"
+focus-fill-alpha = 0.10
+focus-border = "#e5ac67"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#fff1db"
+selected-fill-alpha = 0.18
+selected-border = "#e5ac67"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35

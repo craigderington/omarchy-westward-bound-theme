@@ -1,0 +1,9 @@
+# Subtle translucency over the landscape wallpapers.
+[bar]
+background = "#181c1b"
+background-alpha = 0.94
+text = "#e8ddcb"
+active = "#e5ac67"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28

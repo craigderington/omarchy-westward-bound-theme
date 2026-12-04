@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Navigate the Westward Bound wallpaper journey."""
+from pathlib import Path
+import argparse, fcntl, json, os, subprocess
+
+SLUG = "westward-bound"
+ROOT = Path(__file__).resolve().parent
+route = json.loads((ROOT / "journey.json").read_text())
+scenes = route["scenes"]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("action", nargs="?", default="status",
+                    choices=("next", "previous", "replay", "status") +
+                            tuple(str(i + 1) for i in range(len(scenes))))
+args = parser.parse_args()
+state = Path.home() / ".local/state/omarchy/current"
+if (state / "theme.name").read_text().strip() != SLUG:
+    raise SystemExit("Apply the theme first: omarchy theme set " + SLUG)
+paths = [state / "theme/backgrounds" / scene["file"] for scene in scenes]
+def current_index():
+    current = (state / "background").resolve()
+    return next((i for i,p in enumerate(paths) if p.resolve() == current), 0)
+def show(index):
+    print(f"{index + 1}/{len(scenes)} — {scenes[index]['title']}")
+if args.action == "status":
+    index = current_index()
+    show(index)
+    print((state / "background").resolve())
+    raise SystemExit(0)
+lock_path = Path(os.environ.get("XDG_RUNTIME_DIR", "/tmp")) / "omarchy-westward-journey.lock"
+with lock_path.open("w") as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    index = current_index()
+    if args.action == "replay":
+        toggle = Path.home() / ".local/state/omarchy/toggles/background-intros-off"
+        options = subprocess.run(["hyprctl", "--instance", "0", "-j", "getoption", "animations:enabled"],
+                                 capture_output=True, text=True)
+        if toggle.exists():
+            raise SystemExit("Background intros are disabled. Enable with: omarchy theme bg intro enable")
+        if options.returncode == 0 and not json.loads(options.stdout).get("bool", True):
+            raise SystemExit("Desktop animations are disabled.")
+        intro = paths[index].parent / "intros" / (paths[index].stem + ".mp4")
+        subprocess.run(["owe", "intro", "--start", "still", str(intro)], check=True)
+    else:
+        if args.action == "next":
+            index = (index + 1) % len(scenes)
+        elif args.action == "previous":
+            index = (index - 1) % len(scenes)
+        else:
+            index = int(args.action) - 1
+        subprocess.run(["omarchy", "theme", "bg", "set", str(paths[index])], check=True)
+        show(index)

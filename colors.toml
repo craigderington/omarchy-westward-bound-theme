@@ -1,0 +1,38 @@
+# Westward Bound: mountain dusk, golden plains, and forest lakes.
+mode = "dark"
+
+accent = "#e5ac67"
+cursor = "#f2d4a4"
+selection = "#3c4641"
+selection_background = "#3c4641"
+selection_foreground = "#fff1db"
+muted = "#89958e"
+
+background = "#181c1b"
+dark_background = "#121615"
+darker_background = "#0c100f"
+lighter_background = "#272e2b"
+
+foreground = "#e8ddcb"
+dark_foreground = "#929d95"
+light_foreground = "#c6c4b4"
+bright_foreground = "#fff1db"
+
+red = "#d98b78"
+yellow = "#dfbd7a"
+orange = "#e5ac67"
+green = "#9fb78b"
+cyan = "#86b9b0"
+blue = "#89a9bb"
+magenta = "#b9a1b3"
+brown = "#ab9176"
+
+bright_red = "#f0a18d"
+bright_yellow = "#f3d49a"
+bright_green = "#bad1a2"
+bright_cyan = "#a1d2c8"
+bright_blue = "#a5c9dc"
+bright_magenta = "#d5bbcf"
+
+hyprland_active_border = "#e5ac67 #89a9bb 35deg"
+hyprland_inactive_border = "rgba(58635baa)"
