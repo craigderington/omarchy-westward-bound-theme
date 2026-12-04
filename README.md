@@ -1,14 +1,16 @@
 # Westward Bound
 
-A cross-country road trip from a big-city dawn through dusky Midwestern
+![Westward Bound — six scenes from predawn city streets to a glowing peninsula city](assets/theme-collage.png)
+
+A cross-country road trip from a big-city predawn through dusky Midwestern
 farmland, golden western plains and coastal foothills to the Pacific,
 ending at a glowing peninsula city. Charcoal surfaces, cream text, amber focus, and weathered
 earth colors carry through the desktop, terminals, editors, and lock screen.
 
 ## The journey
 
-1. First Light — an early-morning departure through a big-city skyline.
-2. Heartland Dusk — quiet Midwestern farmland under violet and amber skies.
+1. First Light — a predawn departure through a big-city skyline.
+2. Heartland Dusk — dark Midwestern farmland beneath deep violet clouds and a fading amber horizon.
 3. The Open Road — the original user-supplied road photograph.
 4. Western Pass — golden coastal foothills.
 5. Pacific Arrival — the highway reaches the Pacific.
