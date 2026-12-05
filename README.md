@@ -33,7 +33,13 @@ Dark Wolfcloud motion behavior. Other themes use the native transition.
 
 ## Install and use
 
-Run ./install.sh from this folder. It registers a user-theme symlink,
+Install from the [Westward Bound theme repository](https://github.com/craigderington/omarchy-westward-bound-theme) with Omarchy:
+
+```bash
+omarchy theme install https://github.com/craigderington/omarchy-westward-bound-theme.git
+```
+
+For the local setup, run ./install.sh from this folder. It registers a user-theme symlink,
 enables the existing user background clone, and applies the theme.
 The optional motion installer is tailored to this machine's existing clone
 and refuses to overwrite unfamiliar code.
